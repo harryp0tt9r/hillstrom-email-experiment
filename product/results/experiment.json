@@ -1,0 +1,84 @@
+{
+  "source_sha256": "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece",
+  "assignments": 64000,
+  "srm_p": 0.9036929575604196,
+  "groups": {
+    "Mens E-Mail": {
+      "segment": "Mens E-Mail",
+      "assigned": 21307,
+      "visits": 3894,
+      "purchases": 267,
+      "revenue": 30311.69,
+      "revenue_per_customer": 1.4226165110057727
+    },
+    "No E-Mail": {
+      "segment": "No E-Mail",
+      "assigned": 21306,
+      "visits": 2262,
+      "purchases": 122,
+      "revenue": 13908.33,
+      "revenue_per_customer": 0.6527893551112363
+    },
+    "Womens E-Mail": {
+      "segment": "Womens E-Mail",
+      "assigned": 21387,
+      "visits": 3238,
+      "purchases": 189,
+      "revenue": 23038.11,
+      "revenue_per_customer": 1.0772015710478329
+    }
+  },
+  "contrasts_to_control": [
+    {
+      "arm": "Mens E-Mail",
+      "purchase_difference": 0.006805006519615695,
+      "purchase_ci95": [
+        0.005014344671481532,
+        0.008640723396917826
+      ],
+      "score_p_value": 1.5232235005955425e-13,
+      "revenue_difference": 0.7698271558945364,
+      "smd_baseline": {
+        "history": 0.0076128683215396795,
+        "recency": 0.006831532454259612,
+        "mens": -0.004582325637488713,
+        "womens": 0.007588929691886018,
+        "newbie": -0.0008918953696535858
+      },
+      "revenue_ci95_bootstrap": [
+        0.4894159538278671,
+        1.0582489048216865
+      ],
+      "holm_p_value": 3.046447001191085e-13
+    },
+    {
+      "arm": "Womens E-Mail",
+      "purchase_difference": 0.003111057511085258,
+      "purchase_ci95": [
+        0.0015016571318770087,
+        0.00474547131367293
+      ],
+      "score_p_value": 0.00015710512910668448,
+      "revenue_difference": 0.4244122159365966,
+      "smd_baseline": {
+        "history": 0.0065107224585456485,
+        "recency": 0.005180013205688764,
+        "mens": -0.008630731202833338,
+        "womens": 0.004946313992581982,
+        "newbie": 0.0025567009140795766
+      },
+      "revenue_ci95_bootstrap": [
+        0.17286679889154877,
+        0.6779827274882294
+      ],
+      "holm_p_value": 0.00015710512910668448
+    }
+  ],
+  "next_test": {
+    "baseline": 0.005726086548390125,
+    "mde": 0.002,
+    "alpha": 0.05,
+    "power": 0.8,
+    "n_per_arm": 26218
+  }
+}
