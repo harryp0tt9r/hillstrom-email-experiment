@@ -1,0 +1,327 @@
+{
+  "sha256": "af63bc687fc4152f2123b05c3af7772b37ef3fce2d3f67f812666c9e356baae7",
+  "source_cases": 251734,
+  "source_events": 1595923,
+  "category": "3-way match, invoice before GR",
+  "category_cases": 221010,
+  "cohort": {
+    "has_invoice": 199564,
+    "ambiguous_multiple_or_reversed": 12681,
+    "block_removed_logged": 53569,
+    "receipt_before_invoice": 182875,
+    "invoice_before_receipt_observed": 16356,
+    "no_invoice": 21446,
+    "receipt_unobserved": 322,
+    "clearing_before_any_observed_receipt": 271,
+    "receipt_at_invoice_time": 11,
+    "clearing_signal_single_invoice_no_reversal": 68
+  },
+  "receipt_wait_hours": {
+    "n": 16356,
+    "p50": 29.2,
+    "p90": 145.60833333333335,
+    "buckets": {
+      "До 24 ч": 7114,
+      "24–72 ч": 4282,
+      "72–168 ч": 3701,
+      "Свыше 168 ч": 1259
+    },
+    "over_72_hours": 4960
+  },
+  "variants": [
+    {
+      "activities": [
+        "Record Goods Receipt",
+        "Record Invoice Receipt",
+        "Clear Invoice"
+      ],
+      "cases": 118612
+    },
+    {
+      "activities": [
+        "Record Goods Receipt",
+        "Record Invoice Receipt",
+        "Remove Payment Block",
+        "Clear Invoice"
+      ],
+      "cases": 28811
+    },
+    {
+      "activities": [
+        "Record Goods Receipt",
+        "Record Invoice Receipt"
+      ],
+      "cases": 20157
+    },
+    {
+      "activities": [
+        "Record Invoice Receipt",
+        "Record Goods Receipt",
+        "Remove Payment Block",
+        "Clear Invoice"
+      ],
+      "cases": 13252
+    },
+    {
+      "activities": [
+        "Record Goods Receipt",
+        "Record Invoice Receipt",
+        "Remove Payment Block"
+      ],
+      "cases": 3818
+    },
+    {
+      "activities": [
+        "Record Invoice Receipt",
+        "Record Goods Receipt",
+        "Remove Payment Block"
+      ],
+      "cases": 1049
+    },
+    {
+      "activities": [
+        "Record Goods Receipt",
+        "Record Goods Receipt",
+        "Record Invoice Receipt",
+        "Clear Invoice"
+      ],
+      "cases": 1011
+    },
+    {
+      "activities": [
+        "Record Goods Receipt",
+        "Record Goods Receipt",
+        "Record Invoice Receipt",
+        "Record Invoice Receipt",
+        "Clear Invoice"
+      ],
+      "cases": 667
+    },
+    {
+      "activities": [
+        "Record Goods Receipt",
+        "Record Invoice Receipt",
+        "Cancel Invoice Receipt",
+        "Clear Invoice",
+        "Record Invoice Receipt",
+        "Clear Invoice"
+      ],
+      "cases": 486
+    },
+    {
+      "activities": [
+        "Record Goods Receipt",
+        "Record Invoice Receipt",
+        "Cancel Invoice Receipt",
+        "Clear Invoice",
+        "Record Invoice Receipt",
+        "Remove Payment Block",
+        "Clear Invoice"
+      ],
+      "cases": 301
+    },
+    {
+      "activities": [
+        "Record Goods Receipt",
+        "Record Goods Receipt",
+        "Record Invoice Receipt",
+        "Remove Payment Block",
+        "Clear Invoice"
+      ],
+      "cases": 285
+    },
+    {
+      "activities": [
+        "Record Goods Receipt",
+        "Record Invoice Receipt",
+        "Clear Invoice",
+        "Cancel Invoice Receipt",
+        "Record Invoice Receipt",
+        "Clear Invoice"
+      ],
+      "cases": 283
+    }
+  ],
+  "transitions": [
+    {
+      "from": "Record Goods Receipt",
+      "to": "Record Invoice Receipt",
+      "occurrences": 183829
+    },
+    {
+      "from": "Record Invoice Receipt",
+      "to": "Clear Invoice",
+      "occurrences": 126518
+    },
+    {
+      "from": "Remove Payment Block",
+      "to": "Clear Invoice",
+      "occurrences": 47857
+    },
+    {
+      "from": "Record Invoice Receipt",
+      "to": "Remove Payment Block",
+      "occurrences": 37469
+    },
+    {
+      "from": "Record Invoice Receipt",
+      "to": "Record Goods Receipt",
+      "occurrences": 17259
+    },
+    {
+      "from": "Record Goods Receipt",
+      "to": "Remove Payment Block",
+      "occurrences": 15686
+    },
+    {
+      "from": "Record Goods Receipt",
+      "to": "Record Goods Receipt",
+      "occurrences": 13408
+    },
+    {
+      "from": "Record Invoice Receipt",
+      "to": "Record Invoice Receipt",
+      "occurrences": 3569
+    },
+    {
+      "from": "Clear Invoice",
+      "to": "Record Invoice Receipt",
+      "occurrences": 2897
+    },
+    {
+      "from": "Record Invoice Receipt",
+      "to": "Cancel Invoice Receipt",
+      "occurrences": 2694
+    },
+    {
+      "from": "Clear Invoice",
+      "to": "Clear Invoice",
+      "occurrences": 2665
+    },
+    {
+      "from": "Cancel Invoice Receipt",
+      "to": "Clear Invoice",
+      "occurrences": 2396
+    },
+    {
+      "from": "Clear Invoice",
+      "to": "Cancel Invoice Receipt",
+      "occurrences": 1880
+    },
+    {
+      "from": "Cancel Invoice Receipt",
+      "to": "Record Invoice Receipt",
+      "occurrences": 1608
+    },
+    {
+      "from": "Clear Invoice",
+      "to": "Remove Payment Block",
+      "occurrences": 669
+    },
+    {
+      "from": "Record Goods Receipt",
+      "to": "Cancel Goods Receipt",
+      "occurrences": 614
+    },
+    {
+      "from": "Cancel Invoice Receipt",
+      "to": "Remove Payment Block",
+      "occurrences": 572
+    },
+    {
+      "from": "Record Goods Receipt",
+      "to": "Clear Invoice",
+      "occurrences": 540
+    },
+    {
+      "from": "Remove Payment Block",
+      "to": "Record Goods Receipt",
+      "occurrences": 536
+    },
+    {
+      "from": "Cancel Goods Receipt",
+      "to": "Record Goods Receipt",
+      "occurrences": 521
+    },
+    {
+      "from": "Remove Payment Block",
+      "to": "Record Invoice Receipt",
+      "occurrences": 434
+    },
+    {
+      "from": "Record Goods Receipt",
+      "to": "Cancel Invoice Receipt",
+      "occurrences": 405
+    },
+    {
+      "from": "Remove Payment Block",
+      "to": "Cancel Invoice Receipt",
+      "occurrences": 389
+    },
+    {
+      "from": "Remove Payment Block",
+      "to": "Remove Payment Block",
+      "occurrences": 193
+    },
+    {
+      "from": "Clear Invoice",
+      "to": "Record Goods Receipt",
+      "occurrences": 166
+    },
+    {
+      "from": "Cancel Goods Receipt",
+      "to": "Record Invoice Receipt",
+      "occurrences": 135
+    },
+    {
+      "from": "Record Invoice Receipt",
+      "to": "Cancel Goods Receipt",
+      "occurrences": 59
+    },
+    {
+      "from": "Cancel Goods Receipt",
+      "to": "Cancel Invoice Receipt",
+      "occurrences": 46
+    },
+    {
+      "from": "Remove Payment Block",
+      "to": "Cancel Goods Receipt",
+      "occurrences": 44
+    },
+    {
+      "from": "Clear Invoice",
+      "to": "Cancel Goods Receipt",
+      "occurrences": 36
+    },
+    {
+      "from": "Cancel Goods Receipt",
+      "to": "Clear Invoice",
+      "occurrences": 33
+    },
+    {
+      "from": "Cancel Invoice Receipt",
+      "to": "Cancel Invoice Receipt",
+      "occurrences": 29
+    },
+    {
+      "from": "Cancel Goods Receipt",
+      "to": "Cancel Goods Receipt",
+      "occurrences": 27
+    },
+    {
+      "from": "Cancel Goods Receipt",
+      "to": "Remove Payment Block",
+      "occurrences": 16
+    },
+    {
+      "from": "Cancel Invoice Receipt",
+      "to": "Record Goods Receipt",
+      "occurrences": 7
+    },
+    {
+      "from": "Cancel Invoice Receipt",
+      "to": "Cancel Goods Receipt",
+      "occurrences": 5
+    }
+  ]
+}
