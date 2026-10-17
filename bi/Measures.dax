@@ -1,0 +1,10 @@
+// Add these measures individually to the imported RouteDay table.
+Рейсы = SUM ( RouteDay[scheduled] )
+Прибыли вовремя = SUM ( RouteDay[on_time] )
+Доля прибывших вовремя = DIVIDE ( [Прибыли вовремя], [Рейсы] )
+Отмены = SUM ( RouteDay[cancelled] )
+Доля отмен = DIVIDE ( [Отмены], [Рейсы] )
+Срывы = [Отмены] + SUM ( RouteDay[diverted] ) + SUM ( RouteDay[late] )
+Доля срывов = DIVIDE ( [Срывы], [Рейсы] )
+Доля опозданий среди прибывших =
+    DIVIDE ( SUM ( RouteDay[late] ), SUM ( RouteDay[late] ) + [Прибыли вовремя] )
