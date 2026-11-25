@@ -7,31 +7,8 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCES = {
-    "hillstrom.csv": (
-        "http://www.minethatdata.com/Kevin_Hillstrom_MineThatData_E-MailAnalytics_DataMiningChallenge_2008.03.20.csv",
-        "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece",
-    ),
-    "bpi2019.xes": (
-        "https://data.4tu.nl/file/35ed7122-966a-484e-a0e1-749b64e3366d/864493d1-3a58-47f6-ad6f-27f95f995828?download=1",
-        "af63bc687fc4152f2123b05c3af7772b37ef3fce2d3f67f812666c9e356baae7",
-    ),
-}
-BTS_ZIP_URL = (
-    "https://transtats.bts.gov/PREZIP/"
-    "On_Time_Marketing_Carrier_On_Time_Performance_Beginning_January_2018_2024_{}.zip"
-)
-BTS_HASHES = {
-    6: "b965e1df3f4042c8d2d8bdcb29320295d6c9180b571cf9e21ab8f9438aee02da",
-    7: "b1b2dac29ad2d1e3bc52d5151ca43b1ee0d3e0e1c2a941b974f68bef3dd186ad",
-    8: "1ca5f66b20a55ab993e10f51ce8c652abd4f56336dc77e8c6b6e86e7c33c6b8e",
-}
-SOURCES.update(
-    {
-        f"bts-2024-{month:02d}.zip": (BTS_ZIP_URL.format(month), checksum)
-        for month, checksum in BTS_HASHES.items()
-    }
-)
+SOURCES = {'hillstrom.csv': ('http://www.minethatdata.com/Kevin_Hillstrom_MineThatData_E-MailAnalytics_DataMiningChallenge_2008.03.20.csv',
+                   '0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece')}
 
 
 def file_hash(path: Path) -> str:
